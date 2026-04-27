@@ -1,0 +1,8 @@
+# Sembunyikan folder berat bawaan npm
+node_modules/
+
+# Sembunyikan file rahasia
+.env
+
+# Sembunyikan folder foto user biar repo nggak bengkak
+uploads/
