@@ -79,7 +79,7 @@ exports.getAdminPendingTickets = (req, res) => {
   });
 };
 
-// ADMIN: ACCEPT TRANSAKSI → semua tiket dalam transaksi jadi ACTIVE + KASIH XP KE USER
+// ADMIN: ACCEPT TRANSAKSI - semua tiket dalam transaksi jadi ACTIVE + KASIH XP KE USER
 exports.acceptTicket = (req, res) => {
   db.query('SELECT transaction_id, user_id FROM tickets WHERE id = ?', [req.params.id], (err, rows) => {
     if (err) return res.status(500).json({ error: err.message });

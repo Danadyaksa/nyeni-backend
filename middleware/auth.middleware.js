@@ -5,8 +5,6 @@ const authMiddleware = (req, res, next) => {
   const authHeader = req.headers['authorization'];
   const token = authHeader && authHeader.split(' ')[1];
 
-  // Untuk kelancaran demo (jika client belum mengirimkan token), kita bypass.
-  // Jika ada token, kita verifikasi secara ketat.
   if (!token) {
     return next();
   }

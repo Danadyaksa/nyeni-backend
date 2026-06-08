@@ -12,7 +12,7 @@ const storage = multer.diskStorage({
     cb(null, 'uploads/');
   },
   filename: (req, file, cb) => {
-    // Berikan nama file unik dengan prefix sesuai jenis upload
+    // nama file unik 
     const prefix = file.fieldname === 'avatar' ? 'avatar-' : 'event-';
     cb(null, prefix + Date.now() + path.extname(file.originalname));
   }

@@ -5,7 +5,6 @@ const authMiddleware = require('../middleware/auth.middleware');
 const adminMiddleware = require('../middleware/admin.middleware');
 const upload = require('../middleware/upload.middleware');
 
-// Amankan seluruh rute admin
 router.use(authMiddleware);
 router.use(adminMiddleware);
 
